@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.15.0](https://github.com/authara-org/authara-browser/compare/v0.14.0...v0.15.0) (2026-12-10)
+
+
+### Features
+
+* **api:** generate client from authara-core v0.37.0 ([#44](https://github.com/authara-org/authara-browser/issues/44)) ([bc0fa50](https://github.com/authara-org/authara-browser/commit/bc0fa50c088d08f8d4c58213fb15b90dfa3a0d5d))
+
 ## [0.14.0](https://github.com/authara-org/authara-browser/compare/v0.13.0...v0.14.0) (2026-11-20)
 
 
