@@ -14,6 +14,8 @@ export interface Account {
   passkeys_next_cursor?: string;
 }
 
+export type AccountKind = "standard" | "staff";
+
 export interface AccountPasskey {
   id: string;
   name: string;
@@ -100,6 +102,7 @@ export interface AuthSession {
 export interface AuthUser {
   id: string;
   email: string;
+  account_kind: AccountKind;
   email_verified: boolean;
   email_verified_at?: string;
   username: string;
@@ -168,13 +171,14 @@ export interface CurrentOrganizationMembers {
 export interface CurrentUser {
   id: string;
   email: string;
+  account_kind: AccountKind;
   email_verified: boolean;
   email_verified_at?: string;
   username: string;
   disabled: boolean;
   created_at: string;
   roles: Array<"authara:admin" | "authara:operator">;
-  organization: OrganizationSummary;
+  organization?: OrganizationSummary;
 }
 
 export interface EmailChangeRequest {
@@ -333,7 +337,7 @@ export interface OrganizationMembers {
 export type OrganizationRole = "owner" | "admin" | "member";
 
 export interface OrganizationSessionState {
-  status: "active" | "organization_required";
+  status: "active" | "organization_required" | "not_applicable";
   can_accept_invitation: boolean;
   can_create_organization: boolean;
 }
